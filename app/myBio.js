@@ -85,6 +85,16 @@ export const skills = {
 
 export const experience = [
   {
+    orgName: "Self-Employed (Remote / Bhavnagar, India)",
+    logo: null,
+    role: "Freelance Full-Stack Developer",
+    duration: "Jan 2026 - Present",
+    desc: [
+      "Developed custom full-stack MERN applications for clients, engineering secure RESTful APIs and high-performance responsive UIs",
+      "Managed database schemas, JWT authentication, query optimization, and media integration using MongoDB, Mongoose, and Cloudinary",
+    ],
+  },
+  {
     orgName: "ConnectGo Infoware",
     logo: ConnectGo,
     role: "MERN-Stack Developer",
@@ -112,6 +122,17 @@ export const experience = [
 
 export const projects = [
   {
+    name: "Fouji Car Rental",
+    link: "https://foujicarrental.vercel.app",
+    logo: LuUtensilsCrossed,
+    about: "Full-stack car rental platform featuring vehicle listings, search filters, and booking management.",
+    techStack: "React.js, Node.js, Express.js, MongoDB, Tailwind CSS",
+    desc: [
+      "Delivered full-stack car rental platform for client featuring vehicle listings, search filters, and booking management",
+      "Engineered responsive UI and secure backend integration for seamless user bookings",
+    ],
+  },
+  {
     name: "AI Resume Analyzer",
     link: "https://resume-analyzer-ercs.onrender.com/",
     logo: LuUtensilsCrossed,
@@ -126,7 +147,7 @@ export const projects = [
       "Displayed keywords and improvement insights for better job matching",
       "Designed clean UI for uploading and viewing analysis results",
     ],
-  },,
+  },
   {
     name: "Grocery MERN App",
     link: "https://grocery-mern.onrender.com/",

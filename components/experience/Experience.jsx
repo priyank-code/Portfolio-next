@@ -5,19 +5,28 @@ import Image from 'next/image'
 import { experience } from '@/app/myBio'
 
 const ExpCard = ({ exp }) => {
+    const isFreelance = exp.orgName.includes("Self-Employed");
+
     return (
         <CardContainer>
             <div className="p-7 pb-8 grid gap-4">
                 <div>
-                    <div className="md:w-24 w-22 object-cover">
-                        <Image
-                            className="w-full h-full object-cover"
-                            width={100}
-                            height={100}
-                            src={exp.logo}
-                            alt="experience"
-                        />
-                    </div>
+                    {/* PV badge for Freelance, Image for other companies */}
+                    {isFreelance ? (
+                        <div className="w-12 h-12 md:w-14 md:h-14 rounded-xl bg-[#0A0614]/5 flex items-center justify-center font-bold text-lg md:text-xl text-[#0A0614]">
+                            PV
+                        </div>
+                    ) : (
+                        <div className="md:w-24 w-22 object-cover">
+                            <Image
+                                className="w-full h-full object-cover"
+                                width={100}
+                                height={100}
+                                src={exp.logo}
+                                alt="experience"
+                            />
+                        </div>
+                    )}
 
                     {/* Role */}
                     <div className="font-medium text-[clamp(14px,1.8vw,18px)] leading-tight text-[#0A0614] pt-2">
